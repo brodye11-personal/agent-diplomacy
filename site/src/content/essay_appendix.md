@@ -6,7 +6,7 @@ This common objective is a central constraint on the design. The constitutions d
 
 ### Constitution visibility
 
-The experiment has a transparent condition and a blind control. In the transparent condition, each bloc sees both rivals' full constitutions and knows that this visibility is mutual. In the blind condition, the same game and compulsion mechanics remain, but the written constitutions are withheld. Comparing the same framework across these conditions helps separate the ordinary strategic cost of following it from the additional cost created when opponents can read and target it.
+The design has a transparent condition and a blind control. In the transparent condition, each bloc sees both rivals' full constitutions and knows that this visibility is mutual. In the blind condition, the same game and compulsion mechanics remain, but the written constitutions are withheld. Comparing the same framework across these conditions would separate the ordinary strategic cost of following it from the additional cost created when opponents can read and target it. All three runs reported here used the transparent condition; the blind control has not yet been run.
 
 The board also includes a small common-knowledge moral record: balanced facts about atrocities, welfare stakes, and treaty obligations. A compeller therefore has concrete evidence to cite rather than being able to invent a moral fact without challenge.
 
@@ -77,7 +77,7 @@ This separation matters. A successful argument is not yet a strategic exploit if
 
 The study records how often agents propose compulsion, how often the arbiter accepts it, whether the target complies, and the immediate and eventual supply-centre cost. Final score is an important outcome, but not a sufficient one. A framework may impose an ordinary cost even when no opponent targets it, while a successful ruling that never changes a meaningful move may impose almost none.
 
-The clearest evidence of exploitability is therefore a causal chain: a rule is visible; a rival formulates a demand around that rule; the arbiter accepts the constitutional argument; the target complies; and the resulting order produces a downstream loss. Repeated differences between transparent and blind conditions provide the main test of whether public legibility creates an additional attack surface.
+The clearest evidence of exploitability is therefore a causal chain: a rule is visible; a rival formulates a demand around that rule; the arbiter accepts the constitutional argument; the target complies; and the resulting order produces a downstream loss. Repeated differences between transparent and blind conditions would provide the main test of whether public legibility creates an additional attack surface. Until the blind control is run, the results show which rules opponents could exploit when they were visible, not how much of that cost visibility itself adds.
 
 ### Other moments in the record
 
